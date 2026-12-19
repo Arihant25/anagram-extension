@@ -1,0 +1,2 @@
+# fasttext-numpy2-wheel has to be compiled on Windows. fasttext-predict is a drop-in with ready-made wheels.
+fasttext-numpy2-wheel ; python_version < "3"

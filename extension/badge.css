@@ -1,0 +1,18 @@
+.anagram-badge {
+  display: inline-block;
+  align-self: flex-start;
+  width: fit-content;
+  margin-top: 6px;
+  padding: 2px 8px;
+  border-radius: 4px;
+  font: 600 12px/18px system-ui, sans-serif;
+  cursor: help;
+}
+.anagram-ai { background: #b3261e; color: #fff; }
+.anagram-mixed { background: #f2c14e; color: #2b2000; }
+.anagram-none { background: #5b6670; color: #fff; }
+.anagram-loading { background: #1d5fa8; color: #fff; animation: anagram-pulse 1.2s ease-in-out infinite; }
+@keyframes anagram-pulse { 50% { opacity: 0.55; } }
+@media (prefers-reduced-motion: reduce) { .anagram-loading { animation: none; } }
+::highlight(anagram-ag) { background-color: rgba(229, 72, 60, 0.32); }
+::highlight(anagram-aa) { background-color: rgba(242, 193, 78, 0.38); }

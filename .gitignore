@@ -1,0 +1,7 @@
+# Installed by setup.cmd
+/anagram/
+/anagram-deps/
+# Created on each PC
+/native-host.json
+/server.log
+__pycache__/
